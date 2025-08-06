@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enhanced HTML5 Form</title>
+</head>
+<body>
+
+  <header>
+    <h1>User Registration</h1>
+    <p>Please fill out the form below. All fields marked with * are required.</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>Instructions</h2>
+      <ul>
+        <li>Provide accurate information in all fields.</li>
+        <li>Fields marked with * are mandatory.</li>
+        <li>Your password must be at least 6 characters long.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Registration Form</h2>
+
+      <form action="#" method="post" autocomplete="on">
+
+        <label for="fullname">Full Name *</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="John Doe" required><br><br>
+
+        <label for="email">Email Address *</label><br>
+        <input type="email" id="email" name="email" placeholder="example@mail.com" required><br><br>
+
+        <label for="password">Password *</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter your password" minlength="6" required><br><br>
+
+        <label for="age">Age *</label><br>
+        <input type="number" id="age" name="age" min="18" max="99" required><br><br>
+
+        <label for="dob">Date of Birth *</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <label for="gender">Gender *</label><br>
+        <select id="gender" name="gender" required>
+          <option value="">-- Select --</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="other">Other</option>
+        </select><br><br>
+
+        <label>Choose your interests:</label><br>
+        <input type="checkbox" name="interests" value="tech"> Technology<br>
+        <input type="checkbox" name="interests" value="sports"> Sports<br>
+        <input type="checkbox" name="interests" value="music"> Music<br><br>
+
+        <label>Subscribe to Newsletter? *</label><br>
+        <input type="radio" id="yes" name="subscribe" value="yes" required>
+        <label for="yes">Yes</label><br>
+        <input type="radio" id="no" name="subscribe" value="no">
+        <label for="no">No</label><br><br>
+
+        <label for="bio">Short Bio</label><br>
+        <textarea id="bio" name="bio" rows="4" placeholder="Write a short bio..."></textarea><br><br>
+
+        <label for="profile">Upload Profile Picture</label><br>
+        <input type="file" id="profile" name="profile" accept="image/*"><br><br>
+
+        <label for="referral">Referral Code</label><br>
+        <input type="text" id="referral" name="referral" value="REF123XYZ" readonly><br><br>
+
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Membership Plans</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>Features</th>
+            <th>Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Basic</td>
+            <td>Access to free content</td>
+            <td>Free</td>
+          </tr>
+          <tr>
+            <td>Premium</td>
+            <td>Extra features + Support</td>
+            <td>$9.99/month</td>
+          </tr>
+          <tr>
+            <td>Enterprise</td>
+            <td>All features + Team Access</td>
+            <td>$29.99/month</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Media Section</h2>
+      <p>Listen to our welcome audio:</p>
+      <audio controls>
+        <source src="welcome-message.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio><br><br>
+
+      <p>Sample Image:</p>
+      <img src="https://via.placeholder.com/400x200" alt="Sample Image">
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 HTML Form Project. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
